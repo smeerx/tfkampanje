@@ -1,14 +1,3 @@
-const deadline = new Date("2026-11-20T23:59:59+01:00").getTime();
-const countdown = document.querySelector("#countdown");
-
-function updateCountdown() {
-  const days = Math.max(0, Math.ceil((deadline - Date.now()) / 86400000));
-  if (countdown) countdown.textContent = String(days);
-}
-
-updateCountdown();
-window.setInterval(updateCountdown, 60000);
-
 const copyButton = document.querySelector("#copy-sample");
 const sample = document.querySelector("#sample-text");
 
