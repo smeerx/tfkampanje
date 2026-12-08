@@ -1931,6 +1931,7 @@ footer a:hover {
   justify-self:center;
   min-width:0;
 }
+.association-responses,
 .poster-competition {
   max-width:1320px;
   margin:0 auto;
@@ -1940,6 +1941,67 @@ footer a:hover {
 .poster-competition h2 {
   font-size:clamp(28px,4.5vw,60px);
   overflow-wrap:anywhere;
+}
+.association-responses {
+  background:var(--paper);
+  border-block:1px solid var(--line);
+}
+.association-responses h2 {
+  margin:0;
+  font-size:clamp(30px,4vw,54px);
+  line-height:1.05;
+  letter-spacing:-.045em;
+}
+.association-responses > p {
+  margin:14px 0 24px;
+  color:var(--muted);
+}
+.association-response-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+.association-response-card {
+  min-width:0;
+  padding:22px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.association-response-card h3 {
+  margin:0;
+  font-size:1.3rem;
+}
+.association-response-card p {
+  margin:4px 0 16px;
+  color:var(--muted);
+}
+.association-response-card ul {
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.association-response-card li {
+  border-top:1px solid var(--line);
+}
+.association-response-card a {
+  display:block;
+  padding:11px 0;
+  color:var(--blue);
+  font-weight:650;
+  line-height:1.4;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.association-response-card a span {
+  color:var(--muted);
+  font-size:.85em;
+  white-space:nowrap;
+}
+@media(max-width:820px) {
+  .association-response-grid {
+    grid-template-columns:1fr;
+  }
 }
 .poster-competition-copy {
   max-width:65ch;
